@@ -22,3 +22,6 @@ Release/
 # OS files
 .DS_Store
 Thumbs.db
+# Linux compiled executables
+day*/
+*
