@@ -23,5 +23,5 @@ Release/
 .DS_Store
 Thumbs.db
 # Linux compiled executables
-day*/
+
 *

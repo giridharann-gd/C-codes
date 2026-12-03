@@ -38,10 +38,12 @@ struct node* readsongs()
         lyrics[strcspn(lyrics, "\n")] = '\0';
 
         strcpy(newnode->song, lyrics);
+        
         newnode->next = NULL;
         newnode->prev = NULL;
 
         if(head == NULL)
+
         {
             head = newnode;
             temp = newnode;
